@@ -1,0 +1,29 @@
+# Numeric data in python 
+# integers  is a number 
+# flote is a decimal numbers ( real numbers ) 
+num = 3
+print(type(num)) # it will give you datatype 
+
+# Arithmetic opperation 
+# Addition 3+2
+# Subtration 3-2
+# Multiplication 3*2
+# Divisin 3/2
+# Floor division 3//2 , it will just give you integar 
+# Exponent 3**2 , power 
+# module 3 % 2 , gives the reminder which remains after the division 
+
+# Incrementing a variable 
+num_1 = 1
+num_1 = num_1 +1 
+print(num_1) 
+
+num = 1
+num+=1
+print(num) 
+
+#Absalute value function 
+print(abs(-3))
+
+#round function 
+print(round(3.75,1))
