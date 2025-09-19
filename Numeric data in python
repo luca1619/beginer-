@@ -27,3 +27,18 @@ print(abs(-3))
 
 #round function 
 print(round(3.75,1))
+# Comparion 
+ # Equal 3 == 2
+ # not equal 3!=3
+ # Gearerthan 3) 2
+ # Lessthan 3(2 
+num_1 = 1
+num_2 = 2
+print( num_1 ) num_2) 
+# Casting 
+num_1 = '100'
+num_2 = '200'
+num_2 = int(num_2) , for know to integer 
+num_1 = int(num_1) 
+print(num_1 + num_2) 
+
